@@ -771,6 +771,9 @@ body.my-works-page{
   transform:none;
 }
 @media(max-width:700px){
+  .topbar{
+    backdrop-filter:none;
+  }
   .menu-button{
     background:var(--paper);
   }
