@@ -765,3 +765,17 @@ body.my-works-page{
     font-size:8px;
   }
 }
+
+.works-main.reveal{
+  opacity:1;
+  transform:none;
+}
+@media(max-width:700px){
+  .menu-button{
+    background:var(--paper);
+  }
+  .main-nav{
+    background-color:var(--paper);
+    opacity:1;
+  }
+}
