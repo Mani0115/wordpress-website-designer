@@ -1,4 +1,34 @@
+
+# Allow search engines and AI crawlers
 User-agent: *
 Allow: /
-Disallow:
-Sitemap: https://YOUR-GITHUB-USERNAME.github.io/sitemap.xml
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# AI search and discovery crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Website sitemap
+Sitemap: https://mani0115.github.io/wordpress-website-designer/sitemap.xml
