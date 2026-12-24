@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow:
+Sitemap: https://YOUR-GITHUB-USERNAME.github.io/sitemap.xml
